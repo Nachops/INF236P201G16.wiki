@@ -3,3 +3,9 @@
 * **_Interfaz de usuario intuitiva y fácil de usar._**
 * **_Cumplimiento de los horarios de trabajos del personal médico._**
 * **_Eficiencia y productividad del personal administrativo._**
+
+
+
+
+***
+[Home](Home)
