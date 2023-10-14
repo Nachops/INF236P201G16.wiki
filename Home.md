@@ -4,3 +4,4 @@ Página de inicio de nuestra _wiki_
 * [Actores relevantes](Actores-relevantes)
 * [Diagrama de contexto](Diagrama-de-contexto)
 * [Modelo de dominio](Modelo-de-dominio)
+* [Diagramas de secuencias](Diagramas-de-secuencias)
