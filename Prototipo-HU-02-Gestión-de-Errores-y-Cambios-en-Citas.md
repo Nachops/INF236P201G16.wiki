@@ -10,7 +10,7 @@ Para ejecutar la pantalla asociada a la Historia de Usuario (HU) 02, primero nec
 
 * **_Ejecutar el Comando "np start"_**: Una vez que estés en la carpeta "client", ejecuta el siguiente comando para iniciar la vista de la pantalla asociada a la HU 02, esto iniciará la aplicación y permitirá acceder a la interfaz de usuario:
 
-`> np start`
+`> npm start`
 
 * **_Interactuar con la Pantalla_**: Después de ejecutar el comando, podrás interactuar con la pantalla y realizar las acciones requeridas según la Historia de Usuario 02.
 
