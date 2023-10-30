@@ -6,4 +6,5 @@ Página de inicio de nuestra _wiki_
 * [Modelo de dominio](Modelo-de-dominio)
 * [Diagramas de secuencias](Diagramas-de-secuencias)
 * [Evidencia Proyecto](Evidencia-Proyecto)
+* [Prototipo HU 02 Gestión de Errores y Cambios en Citas](Prototipo-HU-02-Gestión-de-Errores-y-Cambios-en-Citas)
 
